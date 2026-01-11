@@ -1,0 +1,12 @@
+#ifndef OSMODULECALC_GLOBAL_H
+#define OSMODULECALC_GLOBAL_H
+
+#include <QtCore/qglobal.h>
+
+#if defined(OSMODULECALC_LIBRARY)
+#  define OSMODULECALC_EXPORT Q_DECL_EXPORT
+#else
+#  define OSMODULECALC_EXPORT Q_DECL_IMPORT
+#endif
+
+#endif // OSMODULECALC_GLOBAL_H
